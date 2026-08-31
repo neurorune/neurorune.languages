@@ -82,9 +82,9 @@ import sys
 
 path = sys.argv[1]
 markers = [
-    "# [neurorune.languages] Alt+U toggles Japanese hiragana/katakana mode",
+    "-- [neurorune.languages] Alt+U toggles Japanese hiragana/katakana mode",
     "o.bind(\"ALT + U\", \"Toggle hiragana/katakana\", \"omarchy-shell neurorune.languages toggleKana\")",
-    "# [neurorune.languages] Alt+I toggles the previous input method",
+    "-- [neurorune.languages] Alt+I toggles the previous input method",
     "o.bind(\"ALT + I\", \"Toggle previous input method\", \"omarchy-shell neurorune.languages toggleLast\")",
 ]
 with open(path, "r", encoding="utf-8") as f:
